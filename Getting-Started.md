@@ -9,7 +9,7 @@ NEUTRINO の基本的な使い方や仕様・設定等は、[NEUTRINO公式サ�
 インストールは不要ですが、初期設定として、環境設定でNEUTRINOのフォルダの場所を設定する必要があります。<br>
 直下にRun.batが存在するフォルダを設定してください。
 <br>
-![wiki1](https://user-images.githubusercontent.com/62321214/180819183-2cb566af-9b25-4a7b-901f-fa0d367911c2.PNG)<br>
+![Wiki1](https://user-images.githubusercontent.com/62321214/182107777-2ed752d9-c1c9-4f87-81a0-41b21ca29066.jpg)<br>
 <br>
 調声支援ツール本体のフォルダはユーザーフォルダ内（デスクトップ等）に置くことをおすすめします。
 ## プロジェクト
