@@ -1,7 +1,7 @@
 ## はじめに
-本ソフトウェアは [NEUTRINO](https://n3utrino.work/) をGUIで簡単に扱えるように、
+本ソフトウェアは [NEUTRINO](https://studio-neutrino.com/) をGUIで簡単に扱えるように、
 また、ピッチやタイミングなどの中間ファイルを編集するために作成したものです。（非公式ツールです）<br>
-NEUTRINO の基本的な使い方や仕様・設定等は、[NEUTRINO公式サイト](https://n3utrino.work/)をご覧ください。<br>
+NEUTRINO の基本的な使い方や仕様・設定等は、[NEUTRINO公式サイト](https://studio-neutrino.com/)をご覧ください。<br>
 不具合を発見された方は私のTwitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）までご報告いただけると助かります。
 #### 動作環境
 .NET Framework4.8 がインストールされている Windows PC
