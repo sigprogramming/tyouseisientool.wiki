@@ -16,6 +16,9 @@ NSFのコマンドが変更されており、環境設定でコマンドの設�
 ```
 bin\NSF.exe %F0% %Mgc% %Bap% .\model\%ModelDir%\model_nsf.bin %Wave% -l %TimingLabel% -n %NumThreads% -g -i 0 -t
 ```
+## ダウンロード
+各リリースのAssetsからダウンロードできます。<br>
+[ダウンロードページ](https://github.com/sigprogramming/tyouseisientool/wiki/Getting-Started)
 ## インストール
 インストールは不要ですが、初期設定として、環境設定でNEUTRINOのフォルダの場所を設定する必要があります。<br>
 直下にRun.batが存在するフォルダを設定してください。
