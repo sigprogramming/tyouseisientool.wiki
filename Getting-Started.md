@@ -18,7 +18,7 @@ bin\NSF.exe %F0% %Mgc% %Bap% .\model\%ModelDir%\model_nsf.bin %Wave% -l %TimingL
 ```
 ## ダウンロード
 各リリースのAssetsからダウンロードできます。<br>
-[ダウンロードページ](https://github.com/sigprogramming/tyouseisientool/wiki/Getting-Started)
+[ダウンロードページ](https://github.com/sigprogramming/tyouseisientool/releases)
 ## インストール
 インストールは不要ですが、初期設定として、環境設定でNEUTRINOのフォルダの場所を設定する必要があります。<br>
 直下にRun.batが存在するフォルダを設定してください。
