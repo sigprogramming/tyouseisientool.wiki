@@ -10,12 +10,6 @@ NEUTRINOで出力される音声は微妙なピッチのブレがありますが
 .NET Framework4.8 がインストールされている Windows PC<br>
 ※v1.0.0 以上のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://studio-neutrino.com/1295/)となっています。<br>
 　合成に失敗する場合は動作対象のCPU / GPUかどうかご確認ください。
-#### NEUTRINO v1.2.0 を使用する場合
-NSFのコマンドが変更されており、環境設定でコマンドの設定を変更することで実行できるようになります。<br>
-[ファイル] > [環境設定] > [コマンド] のNSFのコマンドを、以下のコマンドに変更します。<br>
-```
-bin\NSF.exe %F0% %Mgc% %Bap% .\model\%ModelDir%\model_nsf.bin %Wave% -l %TimingLabel% -n %NumThreads% -g -i 0 -t
-```
 ## ダウンロード
 各リリースのAssetsからダウンロードできます。<br>
 [ダウンロードページ](https://github.com/sigprogramming/tyouseisientool/releases)
