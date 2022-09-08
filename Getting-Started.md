@@ -17,7 +17,7 @@ NSFのコマンドが変更されており、環境設定でコマンドの設�
 bin\NSF.exe %F0% %Mgc% %Bap% .\model\%ModelDir%\model_nsf.bin %Wave% -l %TimingLabel% -n %NumThreads% -g -i 0 -t
 ```
 #### NSFをCPUモードで実行する
-デフォルトでNSFをGPUモードで実行するようになっていますので、
+デフォルトでNSFをGPUモードで実行するようになっていますので、<br>
 CPUモードで実行する場合は、環境設定でNSFのコマンドの「-g -i 0」を削除して下さい。
 ## ダウンロード
 各リリースのAssetsからダウンロードできます。<br>
