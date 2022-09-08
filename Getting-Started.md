@@ -148,7 +148,6 @@ NEUTRINOやWORLD、NSFなどのモジュールは [NEUTRINO] > [NEUTRINO操作�
 まず、NEUTRINO付属のRun.batで正常に合成できるか確認してください。
 ### Run.batで合成しても失敗する
 - 動作対象のCPU / GPUかどうか
-- NEUTRINO v1.2.0 を使用している場合は、[コマンドの変更](https://github.com/sigprogramming/tyouseisientool/wiki/Getting-Started#v1746%E4%BB%A5%E5%89%8D%E3%81%A7neutrino-v120-%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88)を行っているか
 - 歌詞にひらがな・カタカナ以外の文字が含まれていないか
 - 歌詞が未入力のノートがないか
 - ノートが重複している箇所がないか
@@ -158,5 +157,7 @@ VoiSona等で出力したMusicXMLを使用している場合は、本ツール�
 保存後に再度合成を試してください。
 
 ### 本ツールで合成を行った場合のみ失敗する
-不具合の可能性がありますので、ご報告いただけると助かります。
+- NEUTRINO v1.2.0 を使用している場合は、[コマンドの変更](https://github.com/sigprogramming/tyouseisientool/wiki/Getting-Started#v1746%E4%BB%A5%E5%89%8D%E3%81%A7neutrino-v120-%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88)を行っているか
+
+以上の点が問題ない場合は、不具合の可能性がありますので、ご報告いただけると助かります。
  
