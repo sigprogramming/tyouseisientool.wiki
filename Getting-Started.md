@@ -21,14 +21,14 @@ bin\NSF.exe %F0% %Mgc% %Bap% .\model\%ModelDir%\model_nsf.bin %Wave% -l %TimingL
 CPUモードで実行する場合は、環境設定でNSFのコマンドの「-g -i 0」を削除して下さい。
 ## ダウンロード
 各リリースのAssetsからダウンロードできます。<br>
-[ダウンロードページ](https://github.com/sigprogramming/tyouseisientool/releases)
+[リリースページ](https://github.com/sigprogramming/tyouseisientool/releases)
 ## インストール
 インストールは不要ですが、初期設定として、環境設定でNEUTRINOのフォルダの場所を設定する必要があります。<br>
 直下にRun.batが存在するフォルダを設定してください。
 <br>
 ![Wiki1](https://user-images.githubusercontent.com/62321214/182107777-2ed752d9-c1c9-4f87-81a0-41b21ca29066.jpg)<br>
 <br>
-調声支援ツール本体のフォルダはユーザーフォルダ内（デスクトップ等）に置くことをおすすめします。
+本ツールのフォルダはユーザーフォルダ内（デスクトップ等）に置くことをおすすめします。
 ## プロジェクト
 現在のバージョンでは、musicxmlや中間ファイルはファイル名で関連付けられ、それを元に読み書きが行われます。<br>
 ここでは、musicxmlのファイル名（プロジェクト名）で関連付けられた一連のファイルをプロジェクトとして説明します。<br>
