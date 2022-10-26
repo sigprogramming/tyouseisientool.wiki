@@ -1,6 +1,6 @@
 ## はじめに
 本ソフトウェアは [NEUTRINO](https://studio-neutrino.com/) をGUIで簡単に扱えるように、
-また、ピッチやタイミングなどの中間ファイルを編集するために作成したものです。（非公式ツールです）<br>
+また、ピッチやタイミングなどの中間ファイルを編集するために作成した非公式ツールです。<br>
 NEUTRINO の基本的な使い方や仕様・設定等は、[NEUTRINO公式サイト](https://studio-neutrino.com/)をご覧ください。<br>
 不具合を発見された方は私のTwitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）までご報告いただけると助かります。
 #### ピッチ補正について
@@ -8,8 +8,12 @@ NEUTRINOで出力される音声は微妙なピッチのブレがありますが
 ピッチ補正を行う場合は専用のピッチ補正ソフトを使用することをおすすめします。<br>
 #### 動作環境
 .NET Framework4.8 がインストールされている Windows PC<br>
-※v1.0.0 以上のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://studio-neutrino.com/1295/)となっています。<br>
-　合成に失敗する場合は動作対象のCPU / GPUかどうかご確認ください。
+#### NEUTRINOの動作環境について
+v1.0.0 以降のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://studio-neutrino.com/1295/)となっていましたが、v1.2.1でレガシー版が同梱されるようになりましたので、<br>
+通常版が使用できない方はv1.2.1以降のNEUTRINOのレガシー版をご使用ください。
+レガシー版を使用する際は、環境設定でコマンドの設定を変更してください。<br>
+[ファイル] > [環境設定] > [コマンド] のNEUTRINOのコマンドの、最初の部分を以下のように変更します。<br>
+`bin\NEUTRINO.exe`  --->  `bin\NEUTRINO-legacy.exe`
 #### NSFをCPUモードで実行する
 デフォルトでNSFをGPUモードで実行するようになっていますので、<br>
 CPUモードで実行する場合は、環境設定でNSFのコマンドの「-g -i 0」を削除して下さい。
