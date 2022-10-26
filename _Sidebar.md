@@ -1,0 +1,1 @@
+[使い方](https://github.com/sigprogramming/tyouseisientool/wiki/Getting-Started)
