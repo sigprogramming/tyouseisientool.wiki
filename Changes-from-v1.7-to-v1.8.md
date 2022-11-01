@@ -28,3 +28,8 @@ v1.0.0 以降のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://stu
   - 分解能が480以外のMIDIファイルが読み込めるようになりました
 - エクスポートについて
   - エクスポートから音声の書き出し（WORLDまたはNSF）を行うことができます
+## ダウンロード
+#### 注意
+**まだベータ版なので、不具合がある可能性があります。**<br>
+不具合を発見された方はIssueまたは私のTwitter（@m_sig_tw）にご報告いただけると助かります。<br>
+[v1.8をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.8.0.0-beta4/NEUTRINOTyouseiSienTool-v1.8.0.0-beta4.zip)
