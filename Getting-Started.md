@@ -1,3 +1,4 @@
+**このページはv1.7について説明しています。v1.8のダウンロード・使い方は[こちらのページ](https://github.com/sigprogramming/tyouseisientool/wiki/Changes-from-v1.7-to-v1.8)をご覧ください。**
 ## はじめに
 本ソフトウェアは [NEUTRINO](https://studio-neutrino.com/) をGUIで簡単に扱えるように、
 また、ピッチやタイミングなどの中間ファイルを編集するために作成した非公式ツールです。<br>
@@ -16,7 +17,7 @@ v1.0.0 以降のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://stu
 <br>
 `bin\NEUTRINO.exe`  --->  `bin\NEUTRINO-legacy.exe`
 ## ダウンロード
-**このページはv1.7の使い方を説明しています。v1.8のダウンロード・使い方は[こちらのページ](https://github.com/sigprogramming/tyouseisientool/wiki/Changes-from-v1.7-to-v1.8)をご覧ください。**<br>
+**このページはv1.7について説明しています。v1.8のダウンロード・使い方は[こちらのページ](https://github.com/sigprogramming/tyouseisientool/wiki/Changes-from-v1.7-to-v1.8)をご覧ください。**<br>
 [**v1.7**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.7.5.2/NEUTRINOTyouseiSienTool-v1.7.5.2.zip)
 ## インストール
 インストールは不要ですが、初期設定として、環境設定でNEUTRINOのフォルダの場所を設定する必要があります。<br>
