@@ -1,3 +1,4 @@
+**v1.7については[こちらのページ](https://github.com/sigprogramming/tyouseisientool/wiki/Getting-Started)をご覧ください。**
 ## v1.8 について
 v1.8 では、プロジェクト周りの仕様の変更や、リアルタイムレンダリング機能の追加が行われていますので、<br>
 v1.7 以前と比べて、プロジェクトやNEUTRINOに関する操作が大きく異なります。<br>
