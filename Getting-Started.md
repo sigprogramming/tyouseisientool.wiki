@@ -3,9 +3,6 @@
 また、ピッチやタイミングなどの中間ファイルを編集するために作成した非公式ツールです。<br>
 NEUTRINO の基本的な使い方や仕様・設定等は、[NEUTRINO公式サイト](https://studio-neutrino.com/)をご覧ください。<br>
 不具合を発見された方は私のTwitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）までご報告いただけると助かります。
-#### バージョンについて
-このページはv1.7の使い方を説明しています。<br>
-v1.8については[こちらのページ](https://github.com/sigprogramming/tyouseisientool/wiki/Changes-from-v1.7-to-v1.8)をご覧ください。
 #### ピッチ補正について
 NEUTRINOで出力される音声は微妙なピッチのブレがありますが、本ツールはピッチ補正には向いていないので、
 ピッチ補正を行う場合は専用のピッチ補正ソフトを使用することをおすすめします。<br>
@@ -19,8 +16,8 @@ v1.0.0 以降のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://stu
 <br>
 `bin\NEUTRINO.exe`  --->  `bin\NEUTRINO-legacy.exe`
 ## ダウンロード
-各リリースのAssetsからダウンロードできます。<br>
-[リリースページ](https://github.com/sigprogramming/tyouseisientool/releases)
+**このページはv1.7の使い方を説明しています。v1.8のダウンロード・使い方は[こちらのページ](https://github.com/sigprogramming/tyouseisientool/wiki/Changes-from-v1.7-to-v1.8)をご覧ください。**<br>
+[**v1.7**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.7.5.2/NEUTRINOTyouseiSienTool-v1.7.5.2.zip)
 ## インストール
 インストールは不要ですが、初期設定として、環境設定でNEUTRINOのフォルダの場所を設定する必要があります。<br>
 直下にRun.batが存在するフォルダを設定してください。
