@@ -13,7 +13,7 @@ v1.0.0 以降のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://stu
 <br>
 `bin\NEUTRINO.exe`  --->  `bin\NEUTRINO-legacy.exe`
 #### GPUの使用について
-デフォルトでGPUを使用してNEUTRINOやNSF実行するようになっていますので、<br>
+デフォルトでGPUを使用してNEUTRINOやNSF実行する設定になっていますので、<br>
 GPUを使用するとNEUTRINOやNSFが実行できずレンダリングに失敗する場合は、[環境設定] > [レンダリング] の「GPUを使用する」をオフにしてください。
 
 ## v1.8 での主な変更点
