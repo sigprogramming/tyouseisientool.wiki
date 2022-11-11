@@ -24,7 +24,7 @@ GPUを使用するとNEUTRINOやNSFが実行できずレンダリングに失敗
 不具合を発見された方はIssueまたは私のTwitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）にご報告いただけると助かります。<br>
 [**v1.8-beta4**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.8.0.0-beta4/NEUTRINOTyouseiSienTool-v1.8.0.0-beta4.zip)
 
-**v1.7（旧バージョン）のダウンロード・使い方は[こちらのページ](https://github.com/sigprogramming/tyouseisientool/wiki/v1.7-and-earlier)をご覧ください。**
+v1.7（旧バージョン）のダウンロード・使い方は[こちらのページ](https://github.com/sigprogramming/tyouseisientool/wiki/v1.7-and-earlier)をご覧ください。
 ## インストール
 インストールは不要ですが、初期設定として、環境設定でNEUTRINOのフォルダの場所を設定する必要があります。<br>
 直下にRun.batが存在するフォルダを設定してください。
