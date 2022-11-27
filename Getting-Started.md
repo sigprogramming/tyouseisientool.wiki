@@ -20,7 +20,7 @@ v1.0.0 以降のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://stu
 GPUを使用するとNEUTRINOやNSFが実行できずレンダリングに失敗する場合は、[環境設定] > [レンダリング] の「GPUを使用する」をオフにしてください。
 #### 2022/11/18 追記
 NEUTRINO v1.3.0でNSFのコマンドが変更されていますので、上手く動作しない場合はコマンドを変更してください。<br>
-[ファイル] > [環境設定] > [レンダリング] のNSFのコマンドを以下のように変更します。<br>
+[ファイル] > [環境設定] > [レンダリング] のNSFのコマンドを以下のものに変更します。<br>
 ```
 bin\NSF.exe %F0% %Mgc% %Bap% .\model\%ModelDir%\model_nsf.bin %Wave% -l %TimingLabel% -n %NumThreads% [m:UseGpu] -t
 ```
