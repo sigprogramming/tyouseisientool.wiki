@@ -11,24 +11,18 @@ NEUTRINOで出力される音声は微妙なピッチのブレがありますが
 #### NEUTRINOの動作環境について
 v1.0.0 以降のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://studio-neutrino.com/1295/)となっていましたが、v1.2.1でレガシー版が同梱されるようになりましたので、
 通常版が使用できない方はv1.2.1以降のNEUTRINOのレガシー版をご使用ください。
-レガシー版を使用する際は、環境設定でコマンドの設定を変更してください。<br>
+レガシー版を使用する際は、環境設定でコマンドを変更してください。<br>
 [ファイル] > [環境設定] > [レンダリング] のNEUTRINOのコマンドの、最初の部分を以下のように変更します。<br>
 <br>
 `bin\NEUTRINO.exe`  --->  `bin\NEUTRINO-legacy.exe`
 #### GPUの使用について
 デフォルトでGPUを使用してNEUTRINOやNSF実行する設定になっていますので、<br>
 GPUを使用するとNEUTRINOやNSFが実行できずレンダリングに失敗する場合は、[環境設定] > [レンダリング] の「GPUを使用する」をオフにしてください。
-#### 2022/11/18 追記
-NEUTRINO v1.3.0でNSFのコマンドが変更されていますので、上手く動作しない場合はコマンドを変更してください。<br>
-[ファイル] > [環境設定] > [レンダリング] のNSFのコマンドを以下のものに変更します。<br>
-```
-bin\NSF.exe %F0% %Mgc% %Bap% .\model\%ModelDir%\model_nsf.bin %Wave% -l %TimingLabel% -n %NumThreads% [m:UseGpu] -t
-```
 ## ダウンロード
 #### 注意
 まだベータ版なので、不具合がある可能性があります。<br>
 不具合を発見された方はIssueまたは私のTwitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）にご報告いただけると助かります。<br>
-[**v1.8-beta4**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.8.0.0-beta4/NEUTRINOTyouseiSienTool-v1.8.0.0-beta4.zip)
+[**v1.8-beta5**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.8.0.0-beta5/NEUTRINOTyouseiSienTool-v1.8.0.0-beta5.zip)
 
 v1.7（旧バージョン）のダウンロード・使い方は[こちらのページ](https://github.com/sigprogramming/tyouseisientool/wiki/v1.7-and-earlier)をご覧ください。
 ## インストール
@@ -49,7 +43,7 @@ v1.7（旧バージョン）のダウンロード・使い方は[こちらのペ
 [ファイル] > [名前を付けて保存] で、プロジェクトに名前を付けて保存します。<br>
 プロジェクトフォルダの中にプロジェクトファイル（.ntpj）が存在する形で、本ツールのフォルダの「Projects」フォルダに保存されます。
 ### インポート
-MIDIファイルやMusicXMLファイルを開いた際は、その楽譜データを元に新しいプロジェクトが作成されます。
+MIDIファイルやMusicXMLファイルを開いた場合は、その楽譜データを元に新しいプロジェクトが作成されます。
 ### 音声の書き出し
 [ファイル] > [エクスポート] > [音声のエクスポート] から音声の書き出しが行えます。
 音声は、プロジェクトフォルダ内のexportフォルダに出力されます。
@@ -95,7 +89,7 @@ MIDIファイルやMusicXMLファイルを開いた際は、その楽譜デー�
 # FAQ
 ## 音声が再生されない・音声が書き出されない
 左下に「Failed to render」と表示される場合や、音声の書き出しが行えない場合は、以下の点を確認してください。
-- NEUTRINOの通常版が使用できない環境の場合は、レガシー版を使用する設定を行っているか
+- NEUTRINOの通常版が使用できない場合は、レガシー版を使用する設定を行っているか
 - GPUを使用する設定にしている場合は、GPUが搭載されているPCを使用しているか、また、GPUのドライバが最新になっているか
 
 設定や環境に問題がない場合は、ツールの不具合の可能性がありますので、Twitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）のリプライやDMでご報告いただけると助かります。
