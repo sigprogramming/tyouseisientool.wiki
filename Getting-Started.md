@@ -16,12 +16,14 @@ v1.0.0 以降のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://stu
 <br>
 `bin\NEUTRINO.exe`  --->  `bin\NEUTRINO-legacy.exe`
 #### GPUの使用について
-デフォルトでGPUを使用してNEUTRINOやNSF実行する設定になっていますので、<br>
+デフォルトでGPUを使用してNEUTRINOやNSF実行する設定になっています。<br>
 GPUを使用するとNEUTRINOやNSFが実行できずレンダリングに失敗する場合は、[環境設定] > [レンダリング] の「GPUを使用する」をオフにしてください。
 ## ダウンロード
 #### 注意
-まだベータ版なので、不具合がある可能性があります。<br>
+- NEUTRINO v2.0（Muon）には対応していません。<br>
+- ベータ版なので、不具合がある可能性があります。<br>
 不具合を発見された方はIssueまたは私のTwitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）にご報告いただけると助かります。<br>
+
 [**v1.8-beta5**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.8.0.0-beta5/NEUTRINOTyouseiSienTool-v1.8.0.0-beta5.zip)
 
 v1.7（旧バージョン）のダウンロード・使い方は[こちらのページ](https://github.com/sigprogramming/tyouseisientool/wiki/v1.7-and-earlier)をご覧ください。
