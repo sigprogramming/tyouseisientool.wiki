@@ -20,7 +20,7 @@ v1.0.0 以降のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://stu
 GPUを使用するとNEUTRINOやNSFが実行できずレンダリングに失敗する場合は、[環境設定] > [レンダリング] の「GPUを使用する」をオフにしてください。
 ## ダウンロード
 #### 注意
-- v1.2~v1.3のNEUTRINOに対応しています。v2.0（Muon）には対応していません。<br>
+- v1.2–v1.3のNEUTRINOに対応しています。v2.0（Muon）には対応していません。<br>
 - ベータ版なので、不具合がある可能性があります。<br>
 不具合を発見された方はIssueまたは私のTwitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）にご報告いただけると助かります。<br>
 
