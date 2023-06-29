@@ -15,16 +15,13 @@ v1.0.0 以降のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://stu
 [ファイル] > [環境設定] > [レンダリング] のNEUTRINOのコマンドの、最初の部分を以下のように変更します。<br>
 <br>
 `bin\NEUTRINO.exe`  --->  `bin\NEUTRINO-legacy.exe`
-#### GPUの使用について
-デフォルトでGPUを使用してNEUTRINOやNSF実行する設定になっています。<br>
-GPUを使用するとNEUTRINOやNSFが実行できずレンダリングに失敗する場合は、[環境設定] > [レンダリング] の「GPUを使用する」をオフにしてください。
 ## ダウンロード
-#### 注意
-- v1.2からv1.3までのNEUTRINOに対応しています。**v2.0（Muon）には対応していません。**
+#### v1.9（v2.0以降のNEUTRINOに対応しています）
+[**v1.9.0.0**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.9.0.0/NEUTRINOTyouseiSienTool-v1.9.0.0.zip)
+#### v1.8（v1.2からv1.3までのNEUTRINOに対応しています）
+[**v1.8.0.0**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.8.0.0/NEUTRINOTyouseiSienTool-v1.8.0.0.zip)
 
-[**v1.8**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.8.0.0/NEUTRINOTyouseiSienTool-v1.8.0.0.zip)
-
-v1.7（旧バージョン）のダウンロード・使い方は[こちらのページ](https://github.com/sigprogramming/tyouseisientool/wiki/v1.7-and-earlier)をご覧ください。
+不具合を発見された方はIssueまたはTwitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）にてご報告いただけると助かります。
 ## インストール
 インストールは不要ですが、初期設定として、環境設定でNEUTRINOのフォルダの場所を設定する必要があります。<br>
 直下にRun.batが存在するフォルダを設定してください。
@@ -90,7 +87,7 @@ MIDIファイルやMusicXMLファイルを開いた場合は、その楽譜デ�
 ## 音声が再生されない・音声が書き出されない
 左下に「Failed to render」と表示される場合や、音声の書き出しが行えない場合は、以下の点を確認してください。
 - NEUTRINOの通常版が使用できない場合は、レガシー版を使用する設定を行っているか
-- GPUを使用する設定にしている場合は、GPUが搭載されているPCを使用しているか、また、GPUのドライバが最新になっているか
+- GPUを使用する設定にしている場合は、GPUのドライバが最新になっているか
 
-設定や環境に問題がない場合は、ツールの不具合の可能性がありますので、Twitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）のリプライやDMでご報告いただけると助かります。
+設定や環境に問題がない場合は、ツールの不具合の可能性がありますので、IssueまたはTwitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）にてご報告いただけると助かります。
  
