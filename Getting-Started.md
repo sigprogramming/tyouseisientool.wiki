@@ -1,5 +1,5 @@
 ## はじめに
-本ソフトウェアは [NEUTRINO](https://studio-neutrino.com/) をGUIで扱えるように、
+本ソフトウェアは [NEUTRINO](https://studio-neutrino.com/) をGUIで簡単に扱えるように、
 また、ピッチやタイミングなどの中間ファイルを編集するために作成した非公式ツールです。<br>
 NEUTRINO の基本的な使い方や仕様・設定等は、[NEUTRINO公式サイト](https://studio-neutrino.com/)をご覧ください。<br>
 不具合を発見された方はIssueまたはTwitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）にてご報告いただけると助かります。
@@ -17,9 +17,9 @@ v1.0.0 以降のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://stu
 `bin\NEUTRINO.exe`  --->  `bin\NEUTRINO-legacy.exe`
 ## ダウンロード
 #### v1.9（v2.0以降のNEUTRINOに対応しています）
-[**v1.9.0.0**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.9.0.0/NEUTRINOTyouseiSienTool-v1.9.0.0.zip)
+[**v1.9.0.2**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.9.0.2/NEUTRINOTyouseiSienTool-v1.9.0.2.zip)
 #### v1.8（v1.2からv1.3までのNEUTRINOに対応しています）
-[**v1.8.0.0**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.8.0.0/NEUTRINOTyouseiSienTool-v1.8.0.0.zip)
+[**v1.8.0.2**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.8.0.2/NEUTRINOTyouseiSienTool-v1.8.0.2.zip)
 
 不具合を発見された方はIssueまたはTwitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）にてご報告いただけると助かります。
 ## インストール
