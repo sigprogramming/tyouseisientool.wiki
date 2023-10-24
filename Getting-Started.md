@@ -17,9 +17,9 @@ v1.0.0 以降のNEUTRINOでは[一部のCPU / GPUが動作対象外](https://stu
 `bin\NEUTRINO.exe`  --->  `bin\NEUTRINO-legacy.exe`
 ## ダウンロード
 #### v1.9（v2.0以降のNEUTRINOに対応しています）
-[**v1.9.0.2**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.9.0.2/NEUTRINOTyouseiSienTool-v1.9.0.2.zip)
+[**v1.9.0.3**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.9.0.3/NEUTRINOTyouseiSienTool-v1.9.0.3.zip)
 #### v1.8（v1.2からv1.3までのNEUTRINOに対応しています）
-[**v1.8.0.2**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.8.0.2/NEUTRINOTyouseiSienTool-v1.8.0.2.zip)
+[**v1.8.0.3**をダウンロード](https://github.com/sigprogramming/tyouseisientool/releases/download/v1.8.0.3/NEUTRINOTyouseiSienTool-v1.8.0.3.zip)
 
 不具合を発見された方はIssueまたはTwitter（[@m_sig_tw](https://twitter.com/m_sig_tw)）にてご報告いただけると助かります。
 ## インストール
